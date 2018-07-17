@@ -24,3 +24,14 @@
 > 2. Вторая неделя: полное выполнение заданий, которые будут предлагать на работе, в то же время поиск информации для  написания НИР, ознакомление с информационными ресурсами по ремонту техники, необходимыми для создания сайта
 > 3. Третья неделя: проектирование макета будущего сайта, формирование требований к проекту
 > 4. Четвёртая неделя: отчетность по задачам в организации, написание отчета по проделанной работе и написание НИР
+
+***
+* [День 1](https://github.com/vanya97/vanya97.github.io/wiki/День-1)
+* [День 2](https://github.com/vanya97/vanya97.github.io/wiki/День-2)
+* [День 3](https://github.com/vanya97/vanya97.github.io/wiki/День-3)
+* [День 4](https://github.com/vanya97/vanya97.github.io/wiki/День-4)
+* [День 5](https://github.com/vanya97/vanya97.github.io/wiki/День-5)
+* [День 6](https://github.com/vanya97/vanya97.github.io/wiki/День-6)
+* [День 7](https://github.com/vanya97/vanya97.github.io/wiki/День-7)
+* [День 8](https://github.com/vanya97/vanya97.github.io/wiki/День-8)
+* [День 9](https://github.com/vanya97/vanya97.github.io/wiki/День-9)
