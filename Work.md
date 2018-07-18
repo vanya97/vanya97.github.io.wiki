@@ -26,13 +26,25 @@
 > 4. Четвёртая неделя: отчетность по задачам в организации, написание отчета по проделанной работе и написание НИР
 
 ***
+Первая неделя
 * [День 1](https://github.com/vanya97/vanya97.github.io/wiki/День-1)
 * [День 2](https://github.com/vanya97/vanya97.github.io/wiki/День-2)
 * [День 3](https://github.com/vanya97/vanya97.github.io/wiki/День-3)
 * [День 4](https://github.com/vanya97/vanya97.github.io/wiki/День-4)
 * [День 5](https://github.com/vanya97/vanya97.github.io/wiki/День-5)
+
+***
+Вторая неделя
 * [День 6](https://github.com/vanya97/vanya97.github.io/wiki/День-6)
 * [День 7](https://github.com/vanya97/vanya97.github.io/wiki/День-7)
 * [День 8](https://github.com/vanya97/vanya97.github.io/wiki/День-8)
 * [День 9](https://github.com/vanya97/vanya97.github.io/wiki/День-9)
 * [День 10](https://github.com/vanya97/vanya97.github.io/wiki/День-10)
+
+***
+Третья неделя
+* [День 11](https://github.com/vanya97/vanya97.github.io/wiki/День-11)
+* [День 12](https://github.com/vanya97/vanya97.github.io/wiki/День-12)
+* [День 13](https://github.com/vanya97/vanya97.github.io/wiki/День-13)
+* [День 14](https://github.com/vanya97/vanya97.github.io/wiki/День-14)
+* [День 15](https://github.com/vanya97/vanya97.github.io/wiki/День-15)
