@@ -35,3 +35,4 @@
 * [День 7](https://github.com/vanya97/vanya97.github.io/wiki/День-7)
 * [День 8](https://github.com/vanya97/vanya97.github.io/wiki/День-8)
 * [День 9](https://github.com/vanya97/vanya97.github.io/wiki/День-9)
+* [День 10](https://github.com/vanya97/vanya97.github.io/wiki/День-10)
